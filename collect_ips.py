@@ -124,3 +124,5 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Manual recollect trigger 2026-12-24 (app reported unusable; data verified fresh, forcing a new run).
